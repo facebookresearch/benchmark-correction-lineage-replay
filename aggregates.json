@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "census": {
+    "before": 399,
+    "after": 378,
+    "removed": 21,
+    "changed": 5,
+    "unchanged": 373
+  },
+  "rows": [
+    {"id": "r01", "removed_pass": 6, "changed_before_pass": 3, "changed_after_pass": 3, "unchanged_pass": 259, "unchanged_disagreements": 0},
+    {"id": "r02", "removed_pass": 3, "changed_before_pass": 2, "changed_after_pass": 2, "unchanged_pass": 235, "unchanged_disagreements": 0},
+    {"id": "r03", "removed_pass": 3, "changed_before_pass": 3, "changed_after_pass": 3, "unchanged_pass": 248, "unchanged_disagreements": 0},
+    {"id": "r04", "removed_pass": 5, "changed_before_pass": 2, "changed_after_pass": 2, "unchanged_pass": 274, "unchanged_disagreements": 0},
+    {"id": "r05", "removed_pass": 3, "changed_before_pass": 3, "changed_after_pass": 3, "unchanged_pass": 283, "unchanged_disagreements": 0},
+    {"id": "r06", "removed_pass": 4, "changed_before_pass": 2, "changed_after_pass": 2, "unchanged_pass": 253, "unchanged_disagreements": 0}
+  ]
+}

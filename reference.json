@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "claims": {
+    "changed_tasks": 5,
+    "largest_gain_centi_pp": 323,
+    "model_count": 6,
+    "removed_pass_max": 6,
+    "removed_pass_min": 3,
+    "removed_tasks": 21,
+    "smallest_gain_centi_pp": 214,
+    "unchanged_tasks": 373
+  }
+}

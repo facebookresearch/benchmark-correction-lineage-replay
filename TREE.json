@@ -1,0 +1,80 @@
+{
+  "directories": [
+    ".github",
+    ".github/workflows",
+    "tests"
+  ],
+  "files": [
+    {
+      "kind": "regular",
+      "mode": "0644",
+      "path": ".github/workflows/reader.yml",
+      "sha256": "4fd94a7346c7f0e1ee2b94fb0c30c8171736a16afc2651611e4e8386ab848e29",
+      "size": 1249
+    },
+    {
+      "kind": "regular",
+      "mode": "0644",
+      "path": "CODE_OF_CONDUCT.md",
+      "sha256": "b161b3e2ec4712ebf69efc38ef796d2c701a323aac51cf11759d38e9c56c39bd",
+      "size": 3537
+    },
+    {
+      "kind": "regular",
+      "mode": "0644",
+      "path": "CONTRIBUTING.md",
+      "sha256": "0a5e726a9c068e8934aebc816f77c2b253ed7bb729c22848cf6af053f6e8f808",
+      "size": 1597
+    },
+    {
+      "kind": "regular",
+      "mode": "0644",
+      "path": "LICENSE",
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "size": 1088
+    },
+    {
+      "kind": "regular",
+      "mode": "0644",
+      "path": "NOTICE.md",
+      "sha256": "4fb54e670f02aeb6ecf65838e0c9319e79bb951ac5a643c6389827ec91d76be8",
+      "size": 342
+    },
+    {
+      "kind": "regular",
+      "mode": "0644",
+      "path": "README.md",
+      "sha256": "8df8ecb02e95b5a76bef35531a0d921af2a5630f740167c5ddd3c405c18fdf1b",
+      "size": 3205
+    },
+    {
+      "kind": "regular",
+      "mode": "0644",
+      "path": "aggregates.json",
+      "sha256": "dc3ce24efd385dc11776c3ba477fffe1ab6572c6b93b5264b17a4bce3c01c42f",
+      "size": 1000
+    },
+    {
+      "kind": "regular",
+      "mode": "0644",
+      "path": "reference.json",
+      "sha256": "2df2bdf0aa37249620ce3f2531d4e1781e7e120175fb307ed3a1ba200a01e69e",
+      "size": 258
+    },
+    {
+      "kind": "regular",
+      "mode": "0644",
+      "path": "replay.py",
+      "sha256": "3eb376e0973cb0db3899a0bdebf4353be9bcd36e964b2f94c22d74a2feefdea9",
+      "size": 10362
+    },
+    {
+      "kind": "regular",
+      "mode": "0644",
+      "path": "tests/test_replay.py",
+      "sha256": "8568bb769952196a7179af32a5d554508015edbb4151cfd59e8c3f0fa1278c5b",
+      "size": 10132
+    }
+  ],
+  "schema": 1
+}

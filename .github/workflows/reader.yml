@@ -1,0 +1,33 @@
+name: Recorded benchmark correction replay
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  recorded-counts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - name: Verify and replay the clean reader
+        shell: bash
+        run: |
+          set -euo pipefail
+          unshare --user --map-root-user --net -- bash -seuo pipefail <<'OFFLINE'
+          umask 022
+          root=$(mktemp -d "$RUNNER_TEMP/lineage-reader.XXXXXXXX")
+          trap 'rm -rf -- "$root"' EXIT
+          chmod 0755 "$root"
+          git -c tar.umask=0022 archive HEAD | tar -xf - -C "$root"
+          pin=$(git show HEAD:TREE.json | sha256sum)
+          pin=${pin%% *}
+          cd "$root"
+          python3.12 -I -B replay.py verify --manifest-sha256 "$pin"
+          python3.12 -I -B replay.py replay --manifest-sha256 "$pin"
+          python3.12 -B -s -m unittest discover -s tests -p test_replay.py -v
+          python3.12 -I -B replay.py verify --manifest-sha256 "$pin"
+          OFFLINE
